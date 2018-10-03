@@ -13,19 +13,19 @@ Date : 2018.10.03
 ## Progress Review
 ### Planning
 - Member Info
- - Student_Id
- - Name
- - Grade
- - Email
- - Phone_Number
+  - Student_Id
+  - Name
+  - Grade
+  - Email
+  - Phone_Number
 
 - Finance Info
- - Date
- - Usage
- - User
- - Income
- - Outcome
- - Total
+  - Date
+  - Usage
+  - User
+  - Income
+  - Outcome
+  - Total
 
 ## Frontend
 - Club Member Page
