@@ -19,13 +19,8 @@ Date : 2018.10.03
   - Status (재학, 휴학, 군휴학, 졸업, 휴면)
   - Email 
   - Phone_Number 
+  - Position (직책, 일반회원, 회장, 부회장, 총무, 교육부장, 청소부장)
 
-- Executives Info (임원정보)
-  - Position (직책, 회장, 부회장, 총무, 교육부장, 청소부장)
-  - Student_Id (학번)
-  - Name (이름)
-  - Phone_Number (전화번호)
-  
 1년 이상 로그인 기록이 없을 시 휴면처리 & 메일전송  
 휴면 후 2년 이상 로그인 기록 없을시 삭제, 단 졸업자 제외  
 졸업자는...?  
@@ -54,18 +49,20 @@ Date : 2018.10.03
 Account Book에 해당 정보와 일치하는 돈이 들어오면 자동으로 삭제.  
 알림 기능, 추후 논의.  
 
+추가 수정 삭제 로깅 
+
 ## Frontend
-- Club Member Page
+- Main Page
 
 ## Backend
-- Club Member DB
+- Member model 설계
 
 # To Do
-## Planning
-- Finance Functions
-
 ## Frontend
--
+- 로그인(관리자만)
+- Member Page (list, edit) 
 
 ## Backend
-- 
+- 회원 가입 테이블(관리자만)
+- 로그인 
+- 멤버 조회, 수정, 삭제 기능
