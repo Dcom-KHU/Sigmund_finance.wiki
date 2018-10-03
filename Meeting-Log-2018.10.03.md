@@ -11,8 +11,21 @@ Date : 2018.10.03
 | 박민재    | BK  |   | | |
 
 ## Progress Review
-### Plan
-- None
+### Planning
+- Member Info
+ - Student_Id
+ - Name
+ - Grade
+ - Email
+ - Phone_Number
+
+- Finance Info
+ - Date
+ - Usage
+ - User
+ - Income
+ - Outcome
+ - Total
 
 ## Frontend
 - Club Member Page
@@ -21,7 +34,7 @@ Date : 2018.10.03
 - Club Member DB
 
 # To Do
-## Plan
+## Planning
 - Finance Functions
 
 ## Frontend
