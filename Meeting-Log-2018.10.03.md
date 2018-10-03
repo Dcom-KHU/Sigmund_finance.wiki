@@ -11,8 +11,8 @@ Date : 2018.10.03
 | 박민재    | BK  |   | | |
 
 # Progress Review
-## Planning (학기별 업데이트)
-- Member Info
+## Planning 
+- Member Info (학기별 업데이트)
   - Student_Id (학번)
   - Name (이름)
   - Grade (1, 2, 3, 4)
