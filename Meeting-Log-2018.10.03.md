@@ -10,8 +10,8 @@ Date : 2018.10.03
 | 박진형    | FR  |   | | |
 | 박민재    | BK  |   | | |
 
-## Progress Review
-### Planning
+# Progress Review
+## Planning
 - Member Info
   - Student_Id
   - Name
