@@ -7,7 +7,7 @@ Date : 2018.10.03
 | --- | -------- | ---- |
 | :heavy_check_mark:  | 신은섭    | PM  |   
 |  | 채명준    | FR  |   
-|  | 박진형    | FR  |
+| :heavy_check_mark: | 박진형    | FR  |
 |  | 한지수    | FR  |
 |  | 박민재    | BK  |
 |  | 이유혁    | BK  |
