@@ -5,7 +5,7 @@ Date : 2018.10.03
 
 | Attendance | Name | Dept | 
 | --- | -------- | ---- |
-| <ul><li>[ ] att. </li></ul> | 신은섭    | PM  |   
+| <ul><li>[x] att. </li></ul> | 신은섭    | PM  |   
 | <ul><li>[ ] att. </li></ul> | 한지수    | FR  |   
 | <ul><li>[ ] att. </li></ul> | 박진형    | FR  |
 | <ul><li>[ ] att. </li></ul> | 채명준    | FR  |
