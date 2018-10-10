@@ -6,7 +6,7 @@ Date : 2018.10.03
 | Atte | Name | Dept | 
 | --- | -------- | ---- |
 | :heavy_check_mark:  | 신은섭    | PM  |   
-|  | 채명준    | FR  |   
+| :heavy_check_mark: | 채명준    | FR  |   
 | :heavy_check_mark: | 박진형    | FR  |
 |  | 한지수    | FR  |
 |  | 박민재    | BK  |
@@ -21,7 +21,7 @@ Date : 2018.10.03
 >**회의 때는 풀리퀘스트 내용을 보고 회의 하면서 머지시키도록 하겠습니다.**
 
 ## Frontend
-- [ ] 로그인(관리자만)
+- [x] 로그인(관리자만)
 - [ ] Member Page (list, edit) 
 
 ## Backend
