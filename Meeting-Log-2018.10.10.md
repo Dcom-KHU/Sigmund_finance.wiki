@@ -6,8 +6,9 @@ Date : 2018.10.03
 | Attendee | Dept | : | Absentee | Dept | 
 | -------- | ---- | - | -------- | ---- |
 | 신은섭    | PM  |   | 박민재    | BK  |
-| 채명준    | FR  |   | 이유혁    | BK  |
-| 한지수    | FR  |   | 박진형    | FR  |
+| 한지수    | FR  |   | 이유혁    | BK  |
+|||   | 박진형    | FR  |
+|||| 채명준    | FR  |
 
 
 # Progress Review
