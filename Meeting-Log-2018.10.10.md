@@ -18,15 +18,15 @@ Date : 2018.10.03
 ## Backend
 -  [ ] 회원 테이블(관리자만)
 -  [ ] Member
-  - ID
-  - Password
-  - Student_Id (학번)
-  - Name (이름)
-  - Grade (1, 2, 3, 4)
-  - Status (재학, 휴학, 군휴학, 졸업, 휴면)
-  - Email 
-  - Phone_Number 
-  - Position (직책, 일반회원, 회장, 부회장, 총무, 교육부장, 청소부장, Admin)
+   - ID
+   - Password
+   - Student_Id (학번)
+   - Name (이름)
+   - Grade (1, 2, 3, 4)
+   - Status (재학, 휴학, 군휴학, 졸업, 휴면)
+   - Email 
+   - Phone_Number 
+   - Position (직책, 일반회원, 회장, 부회장, 총무, 교육부장, 청소부장, Admin)
 
 -  [ ] 로그인 기능
 -  [ ] 멤버 조회, 수정, 삭제 기능
