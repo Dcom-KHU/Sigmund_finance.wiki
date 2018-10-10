@@ -5,12 +5,12 @@ Date : 2018.10.03
 
 | Attendance | Name | Dept | 
 | --- | -------- | ---- |
-| <ul><li>[x] att. </li></ul> | 신은섭    | PM  |   
-| <ul><li>[ ] att. </li></ul> | 한지수    | FR  |   
-| <ul><li>[ ] att. </li></ul> | 박진형    | FR  |
-| <ul><li>[ ] att. </li></ul> | 채명준    | FR  |
-| <ul><li>[ ] att. </li></ul> | 박민재    | BK  |
-| <ul><li>[ ] att. </li></ul> | 이유혁    | BK  |
+| :heavy_check_mark:  | 신은섭    | PM  |   
+|  | 한지수    | FR  |   
+|  | 박진형    | FR  |
+|  | 채명준    | FR  |
+|  | 박민재    | BK  |
+|  | 이유혁    | BK  |
 
 
 # Progress Review
