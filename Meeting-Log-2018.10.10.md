@@ -12,6 +12,12 @@ Date : 2018.10.03
 
 
 # Progress Review
+
+## ANNOUNCMENT
+>:loudspeaker:  
+>**앞으로 매주 화요일 자정(AM 12)시 까지 작업 진행 사항을 깃 허브에 올리고 풀리퀘스트를 날려주세요.**  
+>**회의 때는 풀리퀘스트 내용을 보고 회의 하면서 머지시키도록 하겠습니다.**
+
 ## Frontend
 - [ ] 로그인(관리자만)
 - [ ] Member Page (list, edit) 
