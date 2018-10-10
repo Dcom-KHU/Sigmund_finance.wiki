@@ -3,7 +3,7 @@ Regular Meeting.
 
 Date : 2018.10.03
 
-| Attendance | Name | Dept | 
+| Att | Name | Dept | 
 | --- | -------- | ---- |
 | :heavy_check_mark:  | 신은섭    | PM  |   
 |  | 채명준    | FR  |   
