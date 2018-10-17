@@ -43,3 +43,4 @@ Date : 2018.10.17
 
 - [ ] Raspberry pi
 - [ ] sigmund server migraion
+- [ ] back front 통합
