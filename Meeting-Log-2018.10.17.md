@@ -6,7 +6,7 @@ Date : 2018.10.17
 | Atte | Name | Dept | 
 | --- | -------- | ---- |
 | :heavy_check_mark:  | 신은섭    | PM  |   
-|  | 채명준    | FR  |   
+| :heavy_check_mark: | 채명준    | FR  |   
 |  | 박진형    | FR  |
 | :heavy_check_mark: | 한지수    | FR  |
 | :heavy_check_mark: | 박민재    | BK  |
