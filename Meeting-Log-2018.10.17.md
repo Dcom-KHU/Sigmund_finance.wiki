@@ -7,13 +7,11 @@ Date : 2018.10.17
 | --- | -------- | ---- |
 | :heavy_check_mark:  | 신은섭    | PM  |   
 | :heavy_check_mark: | 채명준    | FR  |   
-|  | 박진형    | FR  |
 | :heavy_check_mark: | 한지수    | FR  |
 | :heavy_check_mark: | 박민재    | BK  |
-|  | 이유혁    | BK  |
+| :new: | 정태환    | BK  |
 
-
-# Progress Review
+# To Do 
 
 ## ANNOUNCMENT
 >:loudspeaker:  
@@ -28,8 +26,8 @@ Date : 2018.10.17
 - [ ] Member Page (list, edit) 
 
 ## Backend
-** Node.js로 프레임워크 이전 중 **
--  [ ] 회원 테이블(관리자만)
+-  [ ] Node.js로 프레임워크 이전 중
+-  [ ] 회원 테이블(관리자만 접근 가능)
 -  [ ] Member
    - ID
    - Password
@@ -40,11 +38,8 @@ Date : 2018.10.17
    - Email 
    - Phone_Number 
    - Position (직책, 일반회원, 회장, 부회장, 총무, 교육부장, 청소부장, Admin)
-
 -  [ ] 로그인 기능
 -  [ ] 멤버 조회, 수정, 삭제 기능
 
-# To Do
-## Frontend
-
-## Backend
+- [ ] Raspberry pi
+- [ ] sigmund server migraion
