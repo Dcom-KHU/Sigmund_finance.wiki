@@ -22,10 +22,16 @@ Date : 2018.10.31
 시험으로 인해 2018.11.07일에 다음 회의 재개 하겠습니다.
 
 ## Frontend
+
+> 시험으로 인해 작업 x
+
 - [x] 로그인(관리자만)
 - [ ] Member Page (list, edit) 
 
 ## Backend
+
+> 시험으로 인해 작업 x
+
 -  [ ] Node.js로 프레임워크 이전 중
 -  [ ] 회원 테이블(관리자만 접근 가능)
 -  [ ] Member
@@ -41,6 +47,6 @@ Date : 2018.10.31
 -  [ ] 로그인 기능
 -  [ ] 멤버 조회, 수정, 삭제 기능
 
-- [ ] Raspberry pi
+- [x] Raspberry pi
 - [ ] sigmund server migraion
 - [ ] back front 통합
