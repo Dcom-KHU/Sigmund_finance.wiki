@@ -26,7 +26,7 @@ Date : 2018.10.31
 > 시험으로 인해 작업 x
 
 - [x] 로그인(관리자만)
-- [ ] Member Page (list, edit) 
+- [x] Member Page (list, edit), [pullreq](https://github.com/Dcom-KHU/Sigmund_finance/pull/6) 
 
 ## Backend
 
