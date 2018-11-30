@@ -1,5 +1,5 @@
 ## User List
-> /api/users
+> GET /api/users
 
 ```json
 { 
@@ -22,7 +22,7 @@
 
 ## User Detail
 
-> /api/users/[_id]
+> GET /api/users/[_id]
 
 ```json
 {
@@ -54,4 +54,11 @@
       },
     ]
 }
+```
+
+## Create User
+> POST /users/create
+
+```json
+
 ```
