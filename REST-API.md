@@ -60,5 +60,13 @@
 > POST /users/create
 
 ```json
-
+{
+    "user_id": [user_id],
+    "password": [password],
+    "name": [name],
+    "grade": [grade],
+    "student_id": [student_id],
+    "phone": [phone],
+    "email": [email],
+}
 ```
