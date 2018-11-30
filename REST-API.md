@@ -61,12 +61,12 @@
 
 ```json
 {
-    "user_id": [user_id],
-    "password": [password],
-    "name": [name],
-    "grade": [grade],
-    "student_id": [student_id],
-    "phone": [phone],
-    "email": [email],
+    "user_id": "user_id_kakdkd",
+    "password": "PassWord",
+    "name": "name_kairos",
+    "grade": "1/2/3/4/5/6",
+    "student_id": "20xx104xxx",
+    "phone": "01011112222",
+    "email": "email@email.com",
 }
 ```
