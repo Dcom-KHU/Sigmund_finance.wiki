@@ -70,3 +70,26 @@
     "email": "email@email.com",
 }
 ```
+
+## Update User
+> POST /users/[_id]/update
+
+```json
+{
+    "user_id": "user_id_kakdkd",
+    "password": "PassWord",
+    "name": "name_kairos",
+    "grade": "1/2/3/4/5/6",
+    "student_id": "20xx104xxx",
+    "phone": "01011112222",
+    "email": "email@email.com",
+}
+```
+
+## Delete User
+> POST /users/[_id]/delete
+
+```json
+None
+```
+
